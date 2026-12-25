@@ -1,6 +1,6 @@
 # AI 花札
 
-[こいこいで遊ぶ](https://inata169.github.io/AI-Hanafuda/)
+GitHub Pages で公開するには、Settings → Pages → Deploy from a branch で main と / (root) を選択し、Save を押します。
 
 ブラウザ内で動く全3局のこいこい。AIは公開された場札と自分の札から、役の得点と札の価値で手を選びます。通信やAPIキーは不要です。ローカルでは `python3 -m http.server` で起動できます。
 
