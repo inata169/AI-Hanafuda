@@ -6,6 +6,14 @@
 
 ブラウザ内で動く全3局のこいこい。AIは公開された場札と自分の札から、役の得点と札の価値で手を選びます。通信やAPIキーは不要です。ローカルでは `python3 -m http.server` で起動できます。
 
-絵札は Louie Mantia 原作、[dotty-dev の配色版](https://github.com/dotty-dev/Hanafuda-Louie-Recolor)をファイル名のみ変更して使用。[CC BY-SA 4.0](cards/LICENSE) / [出典一覧](cards/credits.md)。
-
 役判定のテストは `node --test tests/game.test.cjs` で実行できます。
+
+## 絵札のライセンス
+
+**本ゲームでの絵札48枚の使用と、Webサイト・GitHubでの再配布は、[CC BY-SA 4.0（表示・継承 4.0 国際）](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) で認められています。** 本プロジェクトでは次のように利用条件に対応しています。
+
+- **作者と出典の表示**　原画は Louie Mantia、配色は [dotty-dev（Hanafuda-Louie-Recolor）](https://github.com/dotty-dev/Hanafuda-Louie-Recolor/tree/a4ac60e4bd60f95ab8c4e5176b50bfd2e3772992) によるものです。ゲーム内の「遊び方」末尾にも作者名、配布元、ライセンスへのリンクを掲載しています。
+- **変更内容**　`cards/` 内のSVGはファイル名のみ変更しました。全48枚のファイル内容が配布元のSVGと一致することを確認しています。
+- **ライセンスの維持**　絵札は引き続き CC BY-SA 4.0 で配布し、配布元の[ライセンス全文](cards/LICENSE)と[原画の出典一覧](cards/credits.md)を同梱しています。
+
+絵札を改変して公開する場合は、作者と出典を表示し、変更内容を明記したうえで、同じライセンスまたは互換性のあるライセンスで配布してください。このライセンスの対象は絵札48枚です。ゲームのコードや背景など、その他の素材には適用されません。
