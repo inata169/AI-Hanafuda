@@ -80,6 +80,7 @@ function showPlayer(p) {
   const button = $(side + ' .wins')
   const count = won[p].length
   $(side + ' .score').innerHTML = `${scores[p]}<small>文</small>`
+  $(side + ' .profile').classList.toggle('large-score', scores[p] >= 100)
   const label = `${playerName(p)}の取り札 ${count}枚`
   $(side + ' .profile').setAttribute('aria-label', `${playerName(p)} ${scores[p]}文、取り札を表示`)
   if (button.dataset.count !== String(count)) {
