@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 122 200">
+  <defs>
+    <linearGradient id="foil" x1="0" y1=".1" x2=".8" y2=".85">
+      <stop stop-color="#fbd890"/><stop offset=".52" stop-color="#c2944d"/><stop offset="1" stop-color="#fad892"/>
+    </linearGradient>
+    <g id="wave" fill="#142641" stroke="url(#foil)" stroke-width="1.5">
+      <circle r="32"/><circle r="24"/><circle r="16"/><circle r="8"/>
+    </g>
+    <pattern id="waves" width="64" height="32" patternUnits="userSpaceOnUse" x="-3">
+      <use href="#wave" x="32" y="16"/>
+      <use href="#wave" y="32"/><use href="#wave" x="64" y="32"/>
+      <use href="#wave" x="32" y="48"/>
+    </pattern>
+    <path id="petal" d="M0 -2Q-10 -11-6 -16A7 7 0 0 1 6 -16Q10 -11 0 -2" fill="url(#foil)"/>
+  </defs>
+  <rect width="122" height="200" rx="6" fill="#132440"/>
+  <rect x="4" y="4" width="114" height="192" rx="4" fill="url(#waves)" stroke="url(#foil)" stroke-width="1.3"/>
+  <g transform="translate(61 100)">
+    <circle r="30" fill="#132440"/>
+    <circle r="27" stroke="url(#foil)" stroke-width="1.8" fill="none"/>
+    <use href="#petal"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/>
+    <use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/>
+    <circle r="2.5" fill="#fac778"/>
+  </g>
+</svg>

@@ -1,0 +1,101 @@
+.guide-table {
+  width: 100%;
+  table-layout: fixed;
+  border-spacing: 0;
+  color: var(--ink);
+  line-height: 1.4;
+  font-size: clamp(14px, 3.65vw, 22px);
+}
+.guide-table :is(th, td) {
+  padding: clamp(5px, 1vw, 8px) 0;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.guide-table th:first-child { width: 28%; }
+.guide-table thead th {
+  text-align: center;
+  color: var(--gold);
+  border-color: currentColor;
+  font-size: clamp(12px, 3vw, 16px);
+}
+.guide-table :is(th, td):last-child {
+  width: 17%;
+  padding-right: 1%;
+  white-space: nowrap;
+  text-align: right;
+}
+.guide-table small {
+  display: block;
+  margin-top: 3px;
+  font: 500 clamp(11px, 2.7vw, 14px)/1.4 var(--sans);
+}
+.guide-title {
+  display: flex;
+  align-items: center;
+  gap: .4em;
+}
+.guide-title::before {
+  content: "";
+  flex: 0 0 .83em;
+  height: .83em;
+  background: url(images/plum.svg) center / contain no-repeat;
+}
+.guide-value {
+  color: var(--red);
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
+}
+.guide-cards {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(3px, .8vw, 7px);
+  max-width: 250px;
+}
+.guide-cards .face {
+  border-radius: 5%;
+  box-shadow: 0 2px 3px #3b241728;
+}
+.guide-copy {
+  text-align: left;
+  font: 400 clamp(14px, 3vw, 16px)/1.8 var(--sans);
+}
+.guide-copy p { margin: 0 0 1em; }
+.guide-copy h3 {
+  font: inherit;
+  font-size: 1.12em;
+  font-weight: bold;
+  margin: 1em 0 .25em;
+}
+.guide-notes { padding-left: 1.35em; }
+.guide-notes li::marker { color: var(--gold); }
+.guide-notes li + li { margin-top: .5em; }
+.guide-months th:first-child { width: 38%; }
+.guide-months td:last-child { width: auto; }
+.guide-months .guide-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.guide-credits {
+  color: var(--ink);
+  font: 400 12px/1.8 var(--sans);
+  text-align: center;
+}
+.guide-credits a { color: inherit; text-underline-offset: .2em; }
+.guide-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: clamp(14px, 4vw, 20px);
+}
+.guide-total strong { color: var(--red); }
+.guide-roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25em 1em;
+  text-align: left;
+  font: 500 clamp(13px, 3vw, 16px)/1.6 var(--sans);
+  padding: .5em 0 1em;
+  margin-bottom: .5em;
+  border-bottom: 1px solid var(--gold);
+}
+@media (max-width: 420px) {
+  .guide-table .guide-title::before { display: none; }
+  .guide-table .guide-title { font-size: 13px; }
+  .guide-months th:first-child { font-size: 13px; }
+}
